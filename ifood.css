@@ -1,0 +1,98 @@
+body {
+    background-color: rgb(255, 255, 255);
+    box-sizing: border-box;
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: bold;
+    
+}
+
+
+
+.logo {
+    height: 70px;
+    width: auto;
+    margin-right: 50px;
+}
+
+.container {
+    background-color: #f7f7f7;
+    padding: 16px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: -8px -8px 0 -8px;
+    /*topo*/
+}
+
+.btn {
+    background-color: #ea1d2c;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.conta {
+    color: #ea1d2c;
+    text-decoration: none;
+    margin-right: 16px;
+    margin-left: auto;
+
+}
+
+.itens {
+    color: #5a5959;
+    text-decoration: none;
+    margin-right: 30px;
+    
+}
+
+
+
+.titulo{
+    color: #ff0000;
+    font-size: 40px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-left: 200px;
+    text-transform: uppercase;
+    
+    
+}
+
+.subtitulo{
+   margin-left: 100px;
+   margin-top: -40px;
+   font-size: 20px;
+
+}
+
+.descricao{
+    font-size: 20px;
+    margin-top: 100px;
+
+
+
+    width: 300px;
+}
+
+.btnComprar{
+    background-color: #ea1d2c;
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 500px;
+}
+
+.pizza{
+    margin-left: 400px;
+    border-radius: 100px;
+}
+
+.imagem{
+    margin-top: -250px;
+}
