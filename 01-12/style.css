@@ -1,0 +1,126 @@
+
+/* ========================================
+   CORES
+======================================== */
+
+:root {
+    --laranja: #E87524;
+    --marrom: #542D1A;
+    --creme: #F6EBDD;
+    --escuro: #27221E;
+    --laranja-claro: #F9A825;
+}
+
+
+/* ========================================
+   CONFIGURAÇÕES GERAIS
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--creme);
+}
+
+
+/* ========================================
+   MENU SUPERIOR
+======================================== */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 20px 8%;
+
+    background-color: var(--marrom);
+}
+
+
+/* ========================================
+   LOGO
+======================================== */
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+
+    color: var(--creme);
+}
+
+.logo span {
+    color: var(--laranja);
+}
+
+
+/* ========================================
+   LINKS DO MENU
+======================================== */
+
+.menu {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+
+    color: var(--creme);
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.menu a:hover {
+    color: var(--laranja);
+}
+
+
+/* LINK ATIVO */
+
+.menu .ativo {
+    color: var(--laranja);
+    font-weight: bold;
+}
+
+
+/* ========================================
+   BOTÃO PEDIR AGORA
+======================================== */
+
+.botao-pedido {
+    display: inline-block;
+
+    background-color: var(--laranja);
+    color: var(--escuro);
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 12px 24px;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+
+/* EFEITO DO BOTÃO */
+
+.botao-pedido:hover {
+    background-color: var(--laranja-claro);
+
+    transform: scale(1.05);
+}
